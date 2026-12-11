@@ -4,6 +4,7 @@
 /local-install.sh
 /.idea
 /.vscode
+/.openidea
 /.vagrant
 .phpunit.result.cache
 /resources/notifier/*
